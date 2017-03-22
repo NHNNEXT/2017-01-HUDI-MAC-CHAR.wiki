@@ -2,8 +2,6 @@
 ---
 * asd
 * asdf
- ** asdf
- ** asdfasdf
   * asdfasd
 
 1. 
