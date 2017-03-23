@@ -8,7 +8,7 @@
 * [Android](Android스토리보드)
 
 # Links
-* API Usage
+* [API](API)
     
 # Iteration 회고
 
