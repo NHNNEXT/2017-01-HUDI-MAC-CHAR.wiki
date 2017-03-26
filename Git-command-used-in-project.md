@@ -47,5 +47,5 @@ or
 ```
 git pull upstream master
 ```
-
+! local의 master branch는 항상 최신의 상태로 두는게 좋다.
 
