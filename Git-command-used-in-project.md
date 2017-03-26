@@ -59,7 +59,9 @@ git push -f origin [branch name]
 ```
 git fetch upstream
 git rebase upstream/master
+git push origin master
 ```
+[userId] Github repository 에도 NHNNEXT Github repository의 변동사항을 반영하기 위해 마지막에 push를 해준다.
 or
 ```
 git pull upstream master
