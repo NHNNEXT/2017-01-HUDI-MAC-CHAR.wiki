@@ -6,26 +6,30 @@
 두 종류가 존재한다. 평소에 git을 쓰던 것 처럼 git push 만 하게 되면 NHNNEXT Github repository로 push가 된다.
 
 * Github 운영 Rule
-First, ISSUE Enrollement
+First, ISSUE Enrollement with milestone
 ```
 git checkout -b [branch name]
 ```
-(작업)
+(Don't work in master branch.)
+(Working in progress)
 ```
 git add .
 git commit -m "[commit message]"
 ```
 
-- if (여러 개의 commit이 있다면)
+if (여러 개의 commit이 있다면)
 ```
 git rebase -i HEAD~[commit 개수]
 ```
-(vi editor로 이동해서 맨 처음 하나의 pick하고 나머지는 squash 한다.)
+(vi editor로 이동된다. 맨 처음 하나의 `pick`하고 나머지는 `squash` 한다.)
+(하나의 commit message를 제외하고 나머지 commit message는 `dd` 명령어를 통해 삭제한다.
 ```
 git push origin [branch name or commit message]
 ```
+([userId]/2017-HUDI-MAC-CHAR Github repository에는 해당 branch가 존재하지 않지만 push를 하면 자동으로 생성된다.)
 
-* Supplement
+
+### Supplement
   * remote에 NHNNEXT Github repository가 등록되어 있지 않다면
 ```
 git remote add --track master upstream [NHNNEXT Github repository address]
