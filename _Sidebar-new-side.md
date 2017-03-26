@@ -10,7 +10,7 @@
 # Links
 * [API](API)
 * [CodingConvention](CodingConvention)
-* [GitRules](Git command used in project)
+* [GitRules](Git-command-used-in-project)
 
 # Iteration 회고
 
