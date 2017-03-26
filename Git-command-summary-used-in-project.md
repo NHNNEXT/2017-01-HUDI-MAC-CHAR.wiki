@@ -1,5 +1,4 @@
-## Github repository 종류
-
+* Github repository 종류
 1) NHNNEXT/2017-01-HUDI-MAC-CHAR
 2) [userId]/2017-01-HUDI-MAC-CHAR
 
