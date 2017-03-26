@@ -4,24 +4,17 @@
 
 두 종류가 존재한다. 평소에 git을 쓰던 것 처럼 git push 만 하게 되면 NHNNEXT Github repository로 push가 된다.
 
-* Github 운영 Rule
-First, ISSUE Enrollement with milestone
+## Github 운영 Rule
+* First, ISSUE Enrollement with milestone
 ```
-git checkout -b [branch name]
-```
-(Don't work in master branch.)
-(Working in progress)
-```
+git checkout -b [branch name]  //(Don't work in master branch.)
 git add .
 git commit -m "[commit message]"
-```
-
-```
 git push origin [branch name or commit message]
 ```
-([userId]/2017-HUDI-MAC-CHAR Github repository에는 해당 branch가 존재하지 않지만 push를 하면 자동으로 생성된다.)
+[userId]/2017-HUDI-MAC-CHAR Github repository에는 해당 branch가 존재하지 않지만 push를 하면 자동으로 생성된다.
 
-먄약 여러 개의 commit이 있다면, push 하기 전에 다음 명령어를 수행해준다.
+* 먄약 여러 개의 commit이 있다면, push 하기 전에 다음 명령어를 수행해준다.
 ```
 git rebase -i HEAD~[commit 개수]
 ```
