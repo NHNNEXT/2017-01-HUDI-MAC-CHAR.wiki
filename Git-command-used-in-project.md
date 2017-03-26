@@ -16,6 +16,18 @@ git rebase -i HEAD~[commit 개수]
 1. command를 입력하면 vi editor로 이동된다. 맨 처음 하나의 `pick`하고 나머지는 `squash` 한다.
 2. 하나의 commit message를 제외하고 나머지 commit message는 `dd` 명령어를 통해 삭제한다.
 
+### Pull Request Rule
+* push 한 다음, PR(Pull Request)를 추가하고 해당 url과 함께 팀 내 의사소통 채널에 공유한다.(휴디프 카톡방)
+  * PR을 추가할 때는 PR내용에 맞는 label과 Issue number, assignee, reviewer, milestone을 함께 등록한다.
+  * reviewer는 성심성의껏 code review를 진행한다.
+* Code Review가 진행되는 동안은 추가적인 commit을 push 하지 않는다.(매너)
+  * Code Review 내용에는 코드에 대한 질문, 의견 등을 모두 포함한다.
+  * reviewer로 등록되어 있지 않은 경우에도 comment를 추가할 수 있다.
+* LGTM(Look Good To Me)을 두 개 이상 받은 경우에만 merge한다.
+  * Merge 하기 전에는 squash 한 다음에 merge 한다.
+  * Merge 한 다음에도 마찬가지로 팀 내 채널에 공유한다.
+* PR을 추가하려고 하는데 Conflict가 발생하면 해당 Conflict를 해결하고 PR을 추가한다.
+
 ### Supplement
   * remote에 NHNNEXT Github repository가 등록되어 있지 않다면
 ```
@@ -49,3 +61,26 @@ git pull upstream master
 ```
 ! local의 master branch는 항상 최신의 상태로 두는게 좋다.
 
+* Conflict 해결방법
+Tip. 현재 작업 중이던 commit들이 한 개면 conflict를 해결하기가 더 편하므로 `rebase` command를 통해 commit들을 squash한다.
+  * conflict를 해결하는 방법에는 여러가지가 있으며 알고 있는 방법이나 편한 방법을 사용하면 된다.
+```
+git merge upstream/master
+(resolve conflict in IntelliJ or STS or vi editor)
+git add src
+git commit
+git rebase upstream/master
+(resolve conflict in editor again)
+git add src
+git rebase --continue
+git push -f origin [YOUR_WORKING_BRANCH_NAME]
+```
+or
+```
+git fetch upstream
+git rebase upstream/master
+(resolve conflict)
+git add .
+git rebase --continue
+git push -f origin [YOUR_WORKING_BRANCH_NAME]
+```
