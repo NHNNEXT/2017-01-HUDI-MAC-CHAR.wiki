@@ -25,6 +25,7 @@ git rebase -i HEAD~[commit 개수]
 * Code Review가 진행되는 동안은 추가적인 commit을 push 하지 않는다.(매너)
   * Code Review 내용에는 코드에 대한 질문, 의견 등을 모두 포함한다.
   * reviewer로 등록되어 있지 않은 경우에도 comment를 추가할 수 있다.
+  * fix for review[number] commit 도 push 한 다음 PR update를 팀 내 채널에 공유한다.
 * LGTM(Look Good To Me)을 두 개 이상 받은 경우에만 merge한다.
   * Merge 하기 전에는 squash 한 다음에 merge 한다.
   * Merge 한 다음에도 마찬가지로 팀 내 채널에 공유한다.
