@@ -4,4 +4,4 @@
 https://docs.google.com/spreadsheets/d/1G8iQyasfwPDiDpEW6MbyuuQHS4kiOIcQ6Z-f_xjHQ0E/edit#gid=0
 
 * 1 week lecture summary posting
-** [let & const](http://asfirstalways.tistory.com/357)
+  * [let & const](http://asfirstalways.tistory.com/357)
