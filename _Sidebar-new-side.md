@@ -5,7 +5,7 @@
 
 # 스토리보드
 * [WEB](WEB-스토리보드)
-* [IOS](IOS-스토리보드)
+* [iOS](iOS-스토리보드)
 * [Android](Android-스토리보드)
 
 # Links
