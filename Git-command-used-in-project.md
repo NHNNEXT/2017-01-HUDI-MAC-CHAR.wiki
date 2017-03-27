@@ -1,5 +1,5 @@
 ## Github 운영 Rule
-* First, ISSUE Enrollment with milestone and work.
+* First, **ISSUE Enrollment** with milestone based feature list(ref. Google sheet) and work.
 ```
 git checkout -b [branch name]  //(Don't work in master branch.)
 (working...)
