@@ -45,7 +45,9 @@ git add.
 git commit -m "fix for review [number]"
 git push origin [branch name]
 ```
-이 때도 마찬가지로 commit 이 여러개가 되면 `rebase` command를 통해 `squash`하고 push한다.
+이 때도 마찬가지로 commit 이 여러개가 되면 `rebase` command를 통해 `squash`하고 push한다. </br>
+단 이전의 commit까지 squash하지 않는다. review를 반영한 사항만 확인하면 되기 때문에 `fix for review`는 기존의 commit과 별개로 살려두고 마지막에 merge하기 전에만 squash해준다.
+
 
   * 이미 PR을 추가했는데 추가적인 수정사항이 발생할 경우(code review 상황과 다름)
 ```
@@ -62,10 +64,7 @@ git rebase upstream/master
 git push origin master
 ```
 [userId] Github repository 에도 NHNNEXT Github repository의 변동사항을 반영하기 위해 마지막에 push를 해준다.
-or
-```
-git pull upstream master
-```
+
 ! local의 master branch는 항상 최신의 상태로 두는게 좋다.
 
 * Conflict 해결방법 
