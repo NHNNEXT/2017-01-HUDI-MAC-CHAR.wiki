@@ -14,13 +14,14 @@ https://docs.google.com/document/d/1TbmuE6LqpsLMrmdhFF_wJpoA2jqzjJN2i1pHjh8kFAY/
     * Framework: Spring Boot    
     * WAS: Tomcat
     * Database: MySQL
-    * wapper: myBatis
-    * Spring Websocket
+    * Spring WebSocket
 * Front-End Function
-    * HTML CSS jQuery (ES6, WebPack 모듈화)
+    * Tool: Webpack 
+    * HTML, CSS, ES6
     * BootStrap
-    * Template Engine: Handlebars
+    * Template Engine: Handlebars(temporary)
 * IOS
     * Xcode
+    * Objective-C
 * Android
     * Android Studio 
