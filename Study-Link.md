@@ -1,4 +1,6 @@
 ### Study in this project
+* WebSocket study summary posting
+http://asfirstalways.tistory.com/359
 
 * ECMAScript 6 Study schedule table
 https://docs.google.com/spreadsheets/d/1G8iQyasfwPDiDpEW6MbyuuQHS4kiOIcQ6Z-f_xjHQ0E/edit#gid=0
