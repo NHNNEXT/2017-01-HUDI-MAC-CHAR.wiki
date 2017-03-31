@@ -9,7 +9,6 @@
 * [Android](Android-스토리보드)
 
 # Links
-* [API](API)
 * [CodingConvention](CodingConvention)
 * [GitRules](Git-command-used-in-project)
 * [Study](Study-link)
