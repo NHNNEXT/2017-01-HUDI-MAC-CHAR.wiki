@@ -7,7 +7,8 @@ git add .
 git commit -m "[commit message]"
 git push origin [branch name or commit message]
 ```
-cf) [userId]/2017-HUDI-MAC-CHAR Github repository에는 해당 branch가 존재하지 않지만 push를 하면 자동으로 생성된다.
+cf) [userId]/2017-HUDI-MAC-CHAR Github repository에는 해당 branch가 존재하지 않지만 push를 하면 자동으로 생성된다.  
+commit message 작성에는 다음을 참고하자. [Git commit message 작성법](https://item4.github.io/2016-11-01/How-to-Write-a-Git-Commit-Message/)
 
 * 먄약 여러 개의 commit이 있다면, push 하기 전에 다음 명령어를 수행해준다.
 ```
