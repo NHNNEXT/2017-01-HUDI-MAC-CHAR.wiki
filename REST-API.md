@@ -13,6 +13,6 @@
 * message to server : /app/hello
 * broadcast : /topic/roomId
 |api|method|status|response(JSON)|
-|---|---|---|---|---|
+|---|---|---|---|
 
 (정리 중)
