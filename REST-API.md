@@ -11,7 +11,7 @@
 ## Socket API
 * Server socket : /websockethandler
 * message to server : /app/hello
-* broadcast : /topic/roomId
+* broadcast : /topic/roomId  
 |api|method|status|response(JSON)|
 |---|---|---|---|
 
