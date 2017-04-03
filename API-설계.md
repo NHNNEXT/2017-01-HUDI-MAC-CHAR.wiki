@@ -8,7 +8,3 @@
 |/login|GET|login_page.html 리턴|
 |/signup|GET|signup_page.html 리턴|
 |/logout|GET|logout & redirect to /|
-
-## ANDROID API
-
-## IOS API
