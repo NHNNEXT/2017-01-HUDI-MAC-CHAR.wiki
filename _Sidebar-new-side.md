@@ -2,7 +2,6 @@
 * [HOME](HOME)
 * [기능 명세](기능명세)
 * [REST API 설계](REST-API)
-* [API 설계](API 설계)
 * [DB Schema](DB-Schema)
 
 # 스토리보드
