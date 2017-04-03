@@ -6,6 +6,6 @@
 ||/login|GET|login_page.html 리턴|
 ||/signup|GET|signup_page.html 리턴|
 ||/logout|GET|logout & redirect to /|
-|Room|/rooms|GET|waiting_room.html 리턴|
-||/rooms|POST|redirect:game_room.html?roomId 리턴|
-||/rooms/{id}|GET|id로 room을 찾아 리턴|
+|Room|/rooms|GET|대기실 화면|
+||/rooms|POST|room을 생성하고 입장|
+||/rooms/{id}|GET|id로 room을 찾아 입장|
