@@ -1,11 +1,11 @@
-## USER API
+## USER API (Ver 1.0.1)
 |api|method|status|response(JSON)|
 |---|---|---|---|
 |/api/login|POST|![](https://rest.codes/flat/dark/200.svg)|{statusCode: Ok, errorMessage: null}|
-| |POST|![](https://rest.codes/flat/dark/200.svg)|{statusCode: EmailNotFound, errorMessage: "가입되지 않은 이메일입니다."}|
-| |POST|![](https://rest.codes/flat/dark/200.svg)|{statusCode: InvalidPassword, errorMessage: "잘못된 비밀번호 입니다."}|
-|/api/signup|POST|![](https://rest.codes/flat/dark/200.svg)|{statusCode: Ok, errorMessage: null}|
-| |POST|![](https://rest.codes/flat/dark/200.svg)|{statusCode: EmailExist, errorMessage: "이미 존재하는 이메일입니다."}|
+| |POST|![](https://rest.codes/flat/dark/200.svg)|{status: EmailNotFound, msg: "가입되지 않은 이메일입니다."}|
+| |POST|![](https://rest.codes/flat/dark/200.svg)|{status: InvalidPassword, msg: "잘못된 비밀번호 입니다."}|
+|/api/signup|POST|![](https://rest.codes/flat/dark/200.svg)|{statusCode: Ok, msg: null}|
+| |POST|![](https://rest.codes/flat/dark/200.svg)|{status: EmailExist, msg: "이미 존재하는 이메일입니다."}|
 |/logout|GET|![](https://rest.codes/flat/dark/200.svg)|"redirect:/"|
 
 ## Socket API
@@ -14,3 +14,6 @@
 * broadcast : /topic/roomId  
 
 (정리 중)
+
+#### Update history
+04.04) Jbee / modify response
