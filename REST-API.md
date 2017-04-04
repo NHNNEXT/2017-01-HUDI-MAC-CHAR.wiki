@@ -4,7 +4,7 @@
 |/api/login|POST|![](https://rest.codes/flat/dark/200.svg)|{status: Ok, msg: null}|
 | |POST|![](https://rest.codes/flat/dark/200.svg)|{status: EmailNotFound, msg: "가입되지 않은 이메일입니다."}|
 | |POST|![](https://rest.codes/flat/dark/200.svg)|{status: InvalidPassword, msg: "잘못된 비밀번호 입니다."}|
-|/api/signup|POST|![](https://rest.codes/flat/dark/200.svg)|{statusCode: Ok, msg: null}|
+|/api/signup|POST|![](https://rest.codes/flat/dark/200.svg)|{status: Ok, msg: null}|
 | |POST|![](https://rest.codes/flat/dark/200.svg)|{status: EmailExist, msg: "이미 존재하는 이메일입니다."}|
 |/logout|GET|![](https://rest.codes/flat/dark/200.svg)|"redirect:/"|
 
