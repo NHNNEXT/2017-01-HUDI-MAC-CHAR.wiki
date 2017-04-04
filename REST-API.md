@@ -1,7 +1,7 @@
 ## USER API (Ver 1.0.1)
 |api|method|status|response(JSON)|
 |---|---|---|---|
-|/api/login|POST|![](https://rest.codes/flat/dark/200.svg)|{statusCode: Ok, errorMessage: null}|
+|/api/login|POST|![](https://rest.codes/flat/dark/200.svg)|{status: Ok, msg: null}|
 | |POST|![](https://rest.codes/flat/dark/200.svg)|{status: EmailNotFound, msg: "가입되지 않은 이메일입니다."}|
 | |POST|![](https://rest.codes/flat/dark/200.svg)|{status: InvalidPassword, msg: "잘못된 비밀번호 입니다."}|
 |/api/signup|POST|![](https://rest.codes/flat/dark/200.svg)|{statusCode: Ok, msg: null}|
