@@ -16,4 +16,5 @@
 (정리 중)
 
 #### Update history
-* 04.04) Jbee / modify response
+* 04.04) Jbee (1.0.1)
+  * statusCode --> status, errorMsg --> msg  
