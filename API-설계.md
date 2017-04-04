@@ -9,3 +9,4 @@
 |Room|/rooms|GET|대기실 화면|
 ||/rooms|POST|room을 생성하고 입장|
 ||/rooms/{id}|GET|id로 room을 찾아 입장|
+||/rooms/out|GET|입장해있던 room에서 나가기|
