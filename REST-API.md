@@ -14,7 +14,8 @@
 ## LOBBY API
 |api|method|status|response(JSON)|
 |---|---|---|---|
-|/api/lobby|GET|![](https://rest.codes/flat/dark/200.svg)|room list|
+|/api/lobby|GET|![](https://rest.codes/flat/dark/200.svg)|{status: "OK", msg: "Success to get room list", rooms: [ {users, id, title, userCount, secretMode, empty, full} ]}|
+|/api/lobby|GET|![](https://rest.codes/flat/dark/200.svg)|{status: "Invalid Access", msg: "Invalid Access", rooms: null}|
 
 ## ROOM API
 |api|method|status|response(JSON)|
