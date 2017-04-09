@@ -19,11 +19,11 @@
 ## ROOM API
 |api|method|status|response(JSON)|
 |---|---|---|---|
-|/api/room/{id}|GET|![](https://rest.codes/flat/dark/200.svg)|{status: Ok, msg: "Success to enter the room", roomId: {id}|
-|/api/room/{id}|GET|![](https://rest.codes/flat/dark/200.svg)|{status: ENTER_FAILED, msg: "Invalid Access", roomId: {id}|
-|/api/room/{id}|GET|![](https://rest.codes/flat/dark/200.svg)|{status: Ok, msg: "The room is full", roomId: {id}|
-|/api/room|POST|![](https://rest.codes/flat/dark/200.svg)|{status: Ok, msg: "Success to create the room", roomId: {id}|
-|/api/room|DELETE|![](https://rest.codes/flat/dark/200.svg)|{status: Ok, msg: "Success to out the room", roomId: {id}|
+|/api/room/{id}|GET|![](https://rest.codes/flat/dark/200.svg)|{status: Ok, msg: "Success to enter the room", roomId: {id}}|
+|/api/room/{id}|GET|![](https://rest.codes/flat/dark/200.svg)|{status: ENTER_FAILED, msg: "Invalid Access", roomId: {id}}|
+|/api/room/{id}|GET|![](https://rest.codes/flat/dark/200.svg)|{status: Ok, msg: "The room is full", roomId: {id}}|
+|/api/room|POST|![](https://rest.codes/flat/dark/200.svg)|{status: Ok, msg: "Success to create the room", roomId: {id}}|
+|/api/room|DELETE|![](https://rest.codes/flat/dark/200.svg)|{status: Ok, msg: "Success to out the room", roomId: {id}}|
 
 
 ## Socket API
