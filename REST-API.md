@@ -1,4 +1,6 @@
-## USER API (Ver 1.0.1)
+# REST API(Ver 1.1.0)
+
+## USER API
 |api|method|status|response(JSON)|
 |---|---|---|---|
 |/api/login|POST|![](https://rest.codes/flat/dark/200.svg)|{status: Ok, msg: null}|
@@ -9,13 +11,29 @@
 | |POST|![](https://rest.codes/flat/dark/200.svg)|{status: NicknameExist, msg: "이미 사용중인 닉네임입니다."}|
 |/logout|GET|![](https://rest.codes/flat/dark/200.svg)|"redirect:/"|
 
+## LOBBY API
+|api|method|status|response(JSON)|
+|---|---|---|---|
+|/api/lobby|GET|![](https://rest.codes/flat/dark/200.svg)|room list|
+
+## ROOM API
+|api|method|status|response(JSON)|
+|---|---|---|---|
+|/api/room/{id}|GET|![](https://rest.codes/flat/dark/200.svg)|{status: Ok, msg: "success to enter the room", roomId: {id}|
+
+
 ## Socket API
 * Server socket : /websockethandler
-* message to server : /app/hello
-* broadcast : /topic/roomId  
+* message to server : /app/roomId
+* broadcast : /topic/{roomId}  
 
 (정리 중)
 
 #### Update history
-* 04.04) Jbee (1.0.1)
+* 04.04) @Jbee (1.0.1)
   * statusCode --> status, errorMsg --> msg  
+* 04.09) @Jbee (1.0.2)
+  * /app/hello --> /app/roomId
+  * /topic/roomId --> /topic/{roomId}
+* 04.09) @Jbee (1.1.0)
+  * Add Lobby, Room API
