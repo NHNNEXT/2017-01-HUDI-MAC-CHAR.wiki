@@ -3,7 +3,7 @@
 ## USER API
 |api|method|status|response(JSON)|
 |---|---|---|---|
-|/api/login|POST|![](https://rest.codes/flat/dark/200.svg)|{status: Ok, msg: null}|
+|/api/login|POST|![](https://rest.codes/flat/dark/200.svg)|{status: Ok, msg: [user.nickname]}|
 | |POST|![](https://rest.codes/flat/dark/200.svg)|{status: EmailNotFound, msg: "가입되지 않은 이메일입니다."}|
 | |POST|![](https://rest.codes/flat/dark/200.svg)|{status: InvalidPassword, msg: "잘못된 비밀번호입니다."}|
 |/api/signup|POST|![](https://rest.codes/flat/dark/200.svg)|{status: Ok, msg: null}|
@@ -42,3 +42,5 @@
   * /topic/roomId --> /topic/{roomId}
 * 04.09) @Jbee (1.1.0)
   * Add Lobby, Room API
+* 04.09) @bbq923 (1.1.1)
+  * login.ok API modified
