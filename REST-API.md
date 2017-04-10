@@ -3,9 +3,9 @@
 ## USER API
 |api|method|status|response(JSON)|
 |---|---|---|---|
-|/api/login|POST|![](https://rest.codes/flat/dark/200.svg)|{status: Ok, msg: [user.nickname]}|
-| |POST|![](https://rest.codes/flat/dark/200.svg)|{status: EmailNotFound, msg: "가입되지 않은 이메일입니다."}|
-| |POST|![](https://rest.codes/flat/dark/200.svg)|{status: InvalidPassword, msg: "잘못된 비밀번호입니다."}|
+|/api/login|POST|![](https://rest.codes/flat/dark/200.svg)|{status: Ok, msg: null, user: user}|
+| |POST|![](https://rest.codes/flat/dark/200.svg)|{status: EmailNotFound, msg: "가입되지 않은 이메일입니다.", user: null}|
+| |POST|![](https://rest.codes/flat/dark/200.svg)|{status: InvalidPassword, msg: "잘못된 비밀번호입니다.", user: null}|
 |/api/signup|POST|![](https://rest.codes/flat/dark/200.svg)|{status: Ok, msg: null}|
 | |POST|![](https://rest.codes/flat/dark/200.svg)|{status: EmailExist, msg: "이미 가입된 이메일입니다."}|
 | |POST|![](https://rest.codes/flat/dark/200.svg)|{status: NicknameExist, msg: "이미 사용중인 닉네임입니다."}|
