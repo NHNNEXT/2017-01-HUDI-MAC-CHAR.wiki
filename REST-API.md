@@ -1,4 +1,4 @@
-# REST API(Ver 1.1.0)
+# REST API(Ver 1.1.2)
 
 ## USER API
 |api|method|status|response(JSON)|
@@ -29,8 +29,8 @@
 
 ## Socket API
 * Server socket : /websockethandler
-* message to server : /room/{roomId}
-* broadcast : /topic/{roomId}  
+* message to server : /to/chat/{roomId}
+* broadcast : /from/chat/{roomId}  
 
 (정리 중)
 
@@ -44,3 +44,6 @@
   * Add Lobby, Room API
 * 04.09) @bbq923 (1.1.1)
   * login.ok API modified
+* 04.09) @Jbee (1.1.2)
+  * /room/{roomId} --> /to/chat/{roomId}
+  * /topic/{roomId} --> /from/chat/{roomId}  
