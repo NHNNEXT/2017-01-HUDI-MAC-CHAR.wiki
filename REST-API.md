@@ -29,7 +29,7 @@
 
 ## Socket API
 * Server socket : /websockethandler
-* message to server : /room/roomId
+* message to server : /room/{roomId}
 * broadcast : /topic/{roomId}  
 
 (정리 중)
