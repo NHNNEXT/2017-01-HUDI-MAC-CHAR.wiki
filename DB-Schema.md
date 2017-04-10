@@ -39,12 +39,12 @@ INSERT INTO User
 
 VALUES
 
-("bbq9234@naver.com", "1234", "bbq923"),
+("bbq9234@naver.com", "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4", "bbq923"),
 
-("yongjai@gmail.com", "1234", "yongjai"),
+("yongjai@gmail.com", "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4", "yongjai"),
 
-("ljyhanll@gmail.com", "1234", "jbee"),
+("ljyhanll@gmail.com", "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4", "jbee"),
 
-("woohyeon@hanmail.com", "1234", "woohyeon"),
+("woohyeon@hanmail.com", "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4", "woohyeon"),
 
-("wlals822@naver.com", "1234", "wlals"); 
+("wlals822@naver.com", "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4", "wlals"); 
