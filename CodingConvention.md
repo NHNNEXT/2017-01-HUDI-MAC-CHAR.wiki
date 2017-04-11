@@ -1,7 +1,6 @@
 # Coding Convention Reference
 
 * HTML/CSS Coding Convention
-  * [HTML/CSS coding convention summary](http://dev.jwu.s2p.kr/guide/HTML.CSS.CONVENTIONS.html)
   * [NHN Markup coding convention](http://nuli.navercorp.com/data/convention/NHN_Coding_Conventions_for_Markup_Languages.pdf)
 * CSS Snippets
   * [유용한 CSS Snippets](https://nolboo.kim/blog/2013/07/22/50-useful-css-snippets/)
