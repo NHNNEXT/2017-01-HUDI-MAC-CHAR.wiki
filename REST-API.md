@@ -34,16 +34,3 @@
 
 (정리 중)
 
-#### Update history
-* 04.04) @Jbee (1.0.1)
-  * statusCode --> status, errorMsg --> msg  
-* 04.09) @Jbee (1.0.2)
-  * /app/hello --> /app/roomId
-  * /topic/roomId --> /topic/{roomId}
-* 04.09) @Jbee (1.1.0)
-  * Add Lobby, Room API
-* 04.09) @bbq923 (1.1.1)
-  * login.ok API modified
-* 04.09) @Jbee (1.1.2)
-  * /room/{roomId} --> /to/chat/{roomId}
-  * /topic/{roomId} --> /from/chat/{roomId}  
