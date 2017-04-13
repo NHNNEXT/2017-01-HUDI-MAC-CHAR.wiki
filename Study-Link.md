@@ -12,3 +12,4 @@ https://docs.google.com/spreadsheets/d/1G8iQyasfwPDiDpEW6MbyuuQHS4kiOIcQ6Z-f_xjH
   * [Spread, Rest parameter](http://asfirstalways.tistory.com/363)
   * [Destructuring and Default parameter](http://asfirstalways.tistory.com/364)
   * [Class sugar syntax](http://asfirstalways.tistory.com/365)
+  * [Template literal](http://asfirstalways.tistory.com/366)
