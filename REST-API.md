@@ -32,11 +32,11 @@
 |---|---|---|
 |/websockethandler|Server socket||
 |/to/chat/{roomId}|send chat msg||
-|/from/chat/{roomId}|broadcast chat msg||
+|/from/chat/{roomId}|broadcast chat msg|{userName: "메시지 보낸 유저의 닉네임", content: "메시지 내용"}|
 |/to/ready/{roomId}|send ready||
-|/from/ready/{roomId}|broadcast ready||
+|/from/ready/{roomId}|broadcast ready|{userName: "Ready 버튼을 클릭한 유저의 닉네임"}|
 |/to/access/{roomId}|send user enter/exit||
-|/from/access/{roomId}|broadcast user enter/exit||
+|/from/access/{roomId}|broadcast user enter/exit|{userName: "Room에 들어오거나 나간 유저의 닉네임", access: "enter or exit", users: "Room 안의 사용자 목록"|
 
 (정리 중)
 
