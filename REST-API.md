@@ -28,9 +28,15 @@
 
 
 ## Socket API
-* Server socket : /websockethandler
-* message to server : /to/chat/{roomId}
-* broadcast : /from/chat/{roomId}  
+|api|role|response(JSON)|
+|---|---|---|
+|/websockethandler|Server socket||
+|/to/chat/{roomId}|send chat msg||
+|/from/chat/{roomId}|broadcast chat msg||
+|/to/ready/{roomId}|send ready||
+|/from/ready/{roomId}|broadcast ready||
+|/to/access/{roomId}|send user enter/exit||
+|/from/access/{roomId}|broadcast user enter/exit||
 
 (정리 중)
 
@@ -47,3 +53,5 @@
 * 04.09) @Jbee (1.1.2) 
   * /room/{roomId} --> /to/chat/{roomId} 
   * /topic/{roomId} --> /from/chat/{roomId}
+* 04.14) @bbq923 (1.1.3)
+  * Add ready, access Socket API
