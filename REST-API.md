@@ -34,9 +34,9 @@
 |/to/chat/{roomId}|send chat msg||
 |/from/chat/{roomId}|broadcast chat msg|{userName: "메시지 보낸 유저의 닉네임", content: "메시지 내용"}|
 |/to/ready/{roomId}|send ready||
-|/from/ready/{roomId}|broadcast ready|{userName: "Ready 버튼을 클릭한 유저의 닉네임"}|
+|/from/ready/{roomId}|broadcast ready|{userName: "Ready 버튼을 클릭한 유저의 닉네임", startTimer: "true/false"}|
 |/to/access/{roomId}|send user enter/exit||
-|/from/access/{roomId}|broadcast user enter/exit|{userName: "Room에 들어오거나 나간 유저의 닉네임", access: "enter or exit", users: [{id, email, password, nickname, status, enteredRoomId},...]|
+|/from/access/{roomId}|broadcast user enter/exit|{userName: "Room에 들어오거나 나간 유저의 닉네임", access: "enter/exit", users: [{id, email, password, nickname, status, enteredRoomId},...]|
 
 (정리 중)
 
