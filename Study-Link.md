@@ -6,10 +6,11 @@ http://asfirstalways.tistory.com/359
 https://docs.google.com/spreadsheets/d/1G8iQyasfwPDiDpEW6MbyuuQHS4kiOIcQ6Z-f_xjHQ0E/edit#gid=0
 
 * ES6 lecture summary posting
-  * [let & const](http://asfirstalways.tistory.com/357)
-  * [Arrow function](http://asfirstalways.tistory.com/358)
-  * [iteration & for-of statement](http://asfirstalways.tistory.com/361)
-  * [Spread, Rest parameter](http://asfirstalways.tistory.com/363)
-  * [Destructuring and Default parameter](http://asfirstalways.tistory.com/364)
-  * [Class sugar syntax](http://asfirstalways.tistory.com/365)
-  * [Template literal](http://asfirstalways.tistory.com/366)
+  * [let & const](https://jaeyeophan.github.io/2017/04/18/let-const/)
+  * [Arrow function](https://jaeyeophan.github.io/2017/04/18/ES6-2-Arrow-function/)
+  * [iteration & for-of statement](https://jaeyeophan.github.io/2017/04/18/ES6-3-Iteration-and-for-of-statement/)
+  * [Spread, Rest parameter](https://jaeyeophan.github.io/2017/04/18/ES6-4-Spread-Rest-parameter/)
+  * [Destructuring and Default parameter](https://jaeyeophan.github.io/2017/04/18/ES6-5-Destructuring-and-Default-Parameter/)
+  * [Class sugar syntax](https://jaeyeophan.github.io/2017/04/18/ES6-6-Class-sugar-syntax/)
+  * [Template literal](https://jaeyeophan.github.io/2017/04/19/ES6-7-Template-literal/)
+  * [Symbol](https://jaeyeophan.github.io/2017/04/20/ES6-8-Symbol/)
