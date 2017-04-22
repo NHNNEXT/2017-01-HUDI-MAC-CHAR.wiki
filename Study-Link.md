@@ -14,3 +14,4 @@ https://docs.google.com/spreadsheets/d/1G8iQyasfwPDiDpEW6MbyuuQHS4kiOIcQ6Z-f_xjH
   * [Class sugar syntax](https://jaeyeophan.github.io/2017/04/18/ES6-6-Class-sugar-syntax/)
   * [Template literal](https://jaeyeophan.github.io/2017/04/19/ES6-7-Template-literal/)
   * [Symbol](https://jaeyeophan.github.io/2017/04/20/ES6-8-Symbol/)
+  * [Iterator](https://jaeyeophan.github.io/2017/04/21/ES6-9-Iterator/)
