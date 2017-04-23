@@ -2,6 +2,11 @@
 * WebSocket study summary posting  
 http://asfirstalways.tistory.com/359
 
+* Usage about json-server
+[Chai-http 이용하여 REST API test하기](https://jaeyeophan.github.io/2017/04/23/BDD-3-chai-http/)  
+이 포스팅에 json-server 구축하는 내용이 포함되어 있음.
+  
+
 * ECMAScript 6 Study schedule table  
 https://docs.google.com/spreadsheets/d/1G8iQyasfwPDiDpEW6MbyuuQHS4kiOIcQ6Z-f_xjHQ0E/edit#gid=0
 
