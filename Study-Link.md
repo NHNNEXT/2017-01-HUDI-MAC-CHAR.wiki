@@ -15,3 +15,4 @@ https://docs.google.com/spreadsheets/d/1G8iQyasfwPDiDpEW6MbyuuQHS4kiOIcQ6Z-f_xjH
   * [Template literal](https://jaeyeophan.github.io/2017/04/19/ES6-7-Template-literal/)
   * [Symbol](https://jaeyeophan.github.io/2017/04/20/ES6-8-Symbol/)
   * [Iterator](https://jaeyeophan.github.io/2017/04/21/ES6-9-Iterator/)
+  * [Generator](https://jaeyeophan.github.io/2017/04/22/ES6-10-Generator/)
