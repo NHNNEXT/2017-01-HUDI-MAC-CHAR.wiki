@@ -1,4 +1,5 @@
 # REST API(Ver 1.1.2)
+First, running and open http://localhost:8080/swagger-ui.html on browswer
 
 ## USER API
 |api|method|status|response(JSON)|
