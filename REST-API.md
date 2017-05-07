@@ -1,4 +1,4 @@
-# REST API(Ver 1.1.2)
+# REST API(Ver 1.1.4)
 First, running and open http://localhost:8080/swagger-ui.html on browswer
 
 ## USER API
@@ -56,3 +56,5 @@ First, running and open http://localhost:8080/swagger-ui.html on browswer
   * /topic/{roomId} --> /from/chat/{roomId}
 * 04.14) @bbq923 (1.1.3)
   * Add ready, access Socket API
+* 05.07) @Jbee )(1.1.4)
+  * Add Swagger link
