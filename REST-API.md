@@ -1,32 +1,5 @@
-# REST API(Ver 1.1.4)
-First, running and open http://localhost:8080/swagger-ui.html on browswer
-
-## USER API
-|api|method|status|response(JSON)|
-|---|---|---|---|
-|/api/login|POST|![](https://rest.codes/flat/dark/200.svg)|{status: Ok, msg: null, user: user}|
-| |POST|![](https://rest.codes/flat/dark/200.svg)|{status: EmailNotFound, msg: "가입되지 않은 이메일입니다.", user: null}|
-| |POST|![](https://rest.codes/flat/dark/200.svg)|{status: InvalidPassword, msg: "잘못된 비밀번호입니다.", user: null}|
-|/api/signup|POST|![](https://rest.codes/flat/dark/200.svg)|{status: Ok, msg: null}|
-| |POST|![](https://rest.codes/flat/dark/200.svg)|{status: EmailExist, msg: "이미 가입된 이메일입니다."}|
-| |POST|![](https://rest.codes/flat/dark/200.svg)|{status: NicknameExist, msg: "이미 사용중인 닉네임입니다."}|
-|/logout|GET|![](https://rest.codes/flat/dark/200.svg)|"redirect:/"|
-
-## LOBBY API
-|api|method|status|response(JSON)|
-|---|---|---|---|
-|/api/lobby|GET|![](https://rest.codes/flat/dark/200.svg)|{status: "OK", msg: "Success to get room list", rooms: [ {users, id, title, userCount, secretMode, empty, full} ]}|
-|/api/lobby|GET|![](https://rest.codes/flat/dark/200.svg)|{status: "Invalid Access", msg: "Invalid Access", rooms: null}|
-
-## ROOM API
-|api|method|status|response(JSON)|
-|---|---|---|---|
-|/api/room/{id}|GET|![](https://rest.codes/flat/dark/200.svg)|{status: Ok, msg: "Success to enter the room", roomId: {id}}|
-|/api/room/{id}|GET|![](https://rest.codes/flat/dark/200.svg)|{status: ENTER_FAILED, msg: "Invalid Access", roomId: {id}}|
-|/api/room/{id}|GET|![](https://rest.codes/flat/dark/200.svg)|{status: Ok, msg: "The room is full", roomId: {id}}|
-|/api/room|POST|![](https://rest.codes/flat/dark/200.svg)|{status: Ok, msg: "Success to create the room", roomId: {id}}|
-|/api/room|DELETE|![](https://rest.codes/flat/dark/200.svg)|{status: Ok, msg: "Success to out the room", roomId: {id}}|
-
+# REST API(Ver 2.0.0)
+First, running and open http://localhost:8080/swagger-ui.html on browser
 
 ## Socket API
 |api|role|response(JSON)|
@@ -66,3 +39,5 @@ First, running and open http://localhost:8080/swagger-ui.html on browswer
   * Add Swagger link
 * 05.29) @bbq923 (1.1.5)
   * Add gameStart, vote, invest Socket API
+* 06.01) @Jbee (2.0.0)
+  * Remove rest api except socket api
