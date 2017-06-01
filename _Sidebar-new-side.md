@@ -4,7 +4,7 @@
 * [REST API 설계](REST-API)
 * [WEB API](API-설계)
 * [DB Schema](DB-Schema)
-
+* [GameRule](Game-Rule)
 # 스토리보드
 * [WEB](WEB-스토리보드)
 * [iOS](iOS-스토리보드)
