@@ -14,7 +14,7 @@ First, running and open http://localhost:8080/swagger-ui.html on browser
 |/to/gameStart/{roomId}/{userName}|send userName||
 |/from/gameStart/{roomId}/{userName}|broadcast each player's role|"player의 역할"|
 |/to/vote/{roomId}|send voteMessage||
-|/from/vote/{roomId}|broadcast vote result|{msg: "투표의 결과로 사망한 플레이어 이름 or 승/패 메시지", isFinished: "게임이 종료되었는지 여부, true/false", completedVote: "투표가 끝났는지 여부, true/false"}|
+|/from/vote/{roomId}|broadcast vote result|{msg: "투표의 결과로 사망한 플레이어 이름 or 승/패 메시지", isFinished: "게임이 종료되었는지 여부, true/false", completedVote: "투표가 끝났는지 여부, true/false", roleString: "[nickname1]:[role1]&[nickname2]:[role2]&...&[nicknameN]:[roleN]"}|
 |/to/invest/{roomId}/{userName}|send the voted user's nickname||
 |/from/invest/{roomId}/{userName}|broadcast investigation result|"선택한 player의 역할"|
 
